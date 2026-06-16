@@ -1,0 +1,103 @@
+{
+  "timestamp": "2026-05-29T22:13:42.283087",
+  "model_type": "baseline_tfidf_logistic",
+  "test_samples": 4,
+  "overall": {
+    "accuracy": 0.0,
+    "hamming_loss": 0.20833333333333334,
+    "jaccard_score": 0.31666666666666665,
+    "precision_micro": 0.5,
+    "precision_macro": 0.47222222222222227,
+    "recall_micro": 1.0,
+    "recall_macro": 0.6666666666666666,
+    "f1_micro": 0.6666666666666666,
+    "f1_macro": 0.5277777777777778
+  },
+  "per_label": {
+    "toxic": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 2
+    },
+    "severe_toxic": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 0
+    },
+    "obscene": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 1
+    },
+    "threat": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "support": 1
+    },
+    "insult": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "f1_score": 0.5,
+      "support": 1
+    },
+    "identity_hate": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 0
+    }
+  },
+  "confusion_matrices": {
+    "toxic": {
+      "tn": 2,
+      "fp": 0,
+      "fn": 0,
+      "tp": 2
+    },
+    "severe_toxic": {
+      "tn": 3,
+      "fp": 1,
+      "fn": 0,
+      "tp": 0
+    },
+    "obscene": {
+      "tn": 3,
+      "fp": 0,
+      "fn": 0,
+      "tp": 1
+    },
+    "threat": {
+      "tn": 2,
+      "fp": 1,
+      "fn": 0,
+      "tp": 1
+    },
+    "insult": {
+      "tn": 1,
+      "fp": 2,
+      "fn": 0,
+      "tp": 1
+    },
+    "identity_hate": {
+      "tn": 3,
+      "fp": 1,
+      "fn": 0,
+      "tp": 0
+    }
+  },
+  "hyperparameters": {
+    "max_features": 10000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 5,
+    "max_df": 0.8,
+    "C": 4.0,
+    "random_state": 42
+  }
+}
