@@ -447,7 +447,7 @@ class BERTTrainingPipeline:
             warmup_steps=self.config.warmup_steps,
             
             # Evaluation and saving
-            evaluation_strategy=self.config.evaluation_strategy,
+            eval_strategy=self.config.evaluation_strategy,
             save_strategy=self.config.save_strategy,
             load_best_model_at_end=self.config.load_best_model_at_end,
             metric_for_best_model=self.config.metric_for_best_model,

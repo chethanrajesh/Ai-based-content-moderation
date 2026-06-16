@@ -42,6 +42,7 @@ ENV/
 models/bert/checkpoints/
 models/bert/final_model/
 models/bert/tokenizer/
+models/models/
 models/baseline/*.pkl
 !models/baseline/.gitkeep
 !models/bert/.gitkeep

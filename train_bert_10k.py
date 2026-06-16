@@ -32,8 +32,8 @@ def main():
     # Initialize configuration
     config = BERTConfig()
     
-    # Reduce epochs for faster training (optional - you can keep 3 if you want)
-    config.num_epochs = 2  # Reduced from 3 to 2 for faster training
+    # Reduce epochs for faster training
+    config.num_epochs = 1  # Reduced from 3 to 1 for faster training
     
     # Initialize pipeline
     pipeline = BERTTrainingPipeline(config)
@@ -41,11 +41,11 @@ def main():
     # Load and prepare data
     train_df, val_df, test_df = pipeline.load_and_prepare_data()
     
-    # ⚠️ REDUCE DATASET SIZE TO 10K SAMPLES
-    logger.info("\n⚠️  REDUCING DATASET SIZE TO 10K SAMPLES")
-    train_df = train_df.head(7000)
-    val_df = val_df.head(1500)
-    test_df = test_df.head(1500)
+    # ⚠️ REDUCE DATASET SIZE
+    logger.info("\n⚠️  REDUCING DATASET SIZE TO TINY SAMPLES")
+    train_df = train_df.head(10)
+    val_df = val_df.head(5)
+    test_df = test_df.head(5)
     logger.info(f"  Train: {len(train_df):,} samples")
     logger.info(f"  Val:   {len(val_df):,} samples")
     logger.info(f"  Test:  {len(test_df):,} samples")
